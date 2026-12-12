@@ -132,6 +132,14 @@ adaption-antigravity-plugin/
         └── SKILL.md
 ```
 
+## Credits
+
+- Original skills, logo, and MCP integration by [Adaption Labs](https://adaptionlabs.ai) ([adaption-claude-plugin](https://github.com/adaptionlabs/adaption-claude-plugin))
+
 ## License
 
-MIT License — see [LICENSE](./LICENSE). Original skills, logo, and MCP integration by [Adaption Labs](https://adaptionlabs.ai).
+[MIT](LICENSE)
+
+---
+
+Made by [egraich](https://egraich.dev) <3
