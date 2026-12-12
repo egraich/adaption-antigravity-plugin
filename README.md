@@ -16,7 +16,15 @@ Adapted from the official [adaptionlabs/adaption-claude-plugin](https://github.c
 
 ## Installation
 
-### 1. Copy or clone into your Antigravity plugins directory
+### Quick Install (Recommended)
+
+Install directly with the [Antigravity CLI](https://antigravity.google/docs/plugins/):
+
+```bash
+agy plugin install https://github.com/egraich/adaption-antigravity-plugin
+```
+
+### Manual Install
 
 **macOS / Linux:**
 ```bash
@@ -28,27 +36,14 @@ git clone https://github.com/egraich/adaption-antigravity-plugin.git ~/.gemini/c
 git clone https://github.com/egraich/adaption-antigravity-plugin.git "$env:USERPROFILE\.gemini\config\plugins\adaption-labs"
 ```
 
-### 2. Configure Authentication (API Key)
+### Authentication (API Key)
 
 1. Generate an API key at [adaptionlabs.ai/app/settings?tab=api_keys](https://adaptionlabs.ai/app/settings?tab=api_keys) (starts with `pt_live_`).
-2. Open `~/.gemini/config/plugins/adaption-labs/mcp_config.json` and replace `YOUR_ADAPTION_API_KEY` with your key:
+2. When you enable the plugin in Antigravity (via **Customizations → Plugins** or `/plugin`), Antigravity automatically prompts you for `ADAPTION_API_KEY` in a native setup dialog — no manual JSON editing required.
 
-```json
-{
-  "mcpServers": {
-    "adaption-labs": {
-      "url": "https://api.prod.adaptionlabs.ai/api/v1/mcp",
-      "headers": {
-        "Authorization": "Bearer pt_live_your_api_key_here"
-      }
-    }
-  }
-}
-```
+> **Security note:** Your API key is stored locally by Antigravity and is never written back into the plugin's repository files.
 
-> **Security note:** Never commit your real API key to Git.
-
-### 3. Verify the Plugin
+### Verify the Plugin
 
 Validate the plugin structure using the Antigravity CLI:
 

@@ -3,8 +3,16 @@
     "adaption-labs": {
       "url": "https://api.prod.adaptionlabs.ai/api/v1/mcp",
       "headers": {
-        "Authorization": "Bearer YOUR_ADAPTION_API_KEY"
-      }
+        "Authorization": "Bearer ${ADAPTION_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "ADAPTION_API_KEY",
+          "title": "Adaption Labs API Key",
+          "description": "API key starting with pt_live_ from your Adaption account settings.",
+          "link": "https://adaptionlabs.ai/app/settings?tab=api_keys"
+        }
+      ]
     }
   }
 }
