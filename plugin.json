@@ -1,0 +1,18 @@
+{
+  "name": "adaption-labs",
+  "displayName": "Adaption Labs",
+  "version": "0.2.0",
+  "description": "Connect Antigravity to Adaption Labs for dataset management, synthetic data generation (Invent), and AutoScientist fine-tuning workflows.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List my Adaption datasets",
+    "Import a HuggingFace dataset and adapt it for fine-tuning",
+    "Generate 500 synthetic training examples using Invent"
+  ],
+  "author": {
+    "name": "Adaption",
+    "url": "https://adaptionlabs.ai"
+  },
+  "homepage": "https://docs.adaptionlabs.ai",
+  "repository": "https://github.com/egraich/adaption-antigravity-plugin"
+}

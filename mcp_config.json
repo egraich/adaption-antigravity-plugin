@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "adaption-labs": {
+      "url": "https://api.prod.adaptionlabs.ai/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_ADAPTION_API_KEY"
+      }
+    }
+  }
+}
