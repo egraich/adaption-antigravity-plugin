@@ -2,7 +2,7 @@
   "name": "adaption-labs",
   "displayName": "Adaption Labs",
   "version": "0.2.0",
-  "description": "Connect Antigravity to Adaption Labs for dataset management, synthetic data generation (Invent), and AutoScientist fine-tuning workflows.",
+  "description": "Unofficial Antigravity port of adaptionlabs/adaption-claude-plugin (connects to Adaption Labs' official MCP endpoint and includes the upstream skills).",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "List my Adaption datasets",

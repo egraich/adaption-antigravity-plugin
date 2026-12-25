@@ -1,13 +1,13 @@
 # Adaption Labs Plugin for Antigravity
 
-Connect [Google Antigravity](https://antigravity.google) to [Adaption Labs](https://adaptionlabs.ai) for dataset management, synthetic dataset generation (**Invent**), and **AutoScientist** fine-tuning workflows.
+Unofficial [Google Antigravity](https://antigravity.google) port of the official [adaptionlabs/adaption-claude-plugin](https://github.com/adaptionlabs/adaption-claude-plugin) by [Adaption Labs](https://adaptionlabs.ai).
 
-Adapted from the official [adaptionlabs/adaption-claude-plugin](https://github.com/adaptionlabs/adaption-claude-plugin) into native Antigravity plugin format.
+This repository does not implement or host an MCP server — it repackages Adaption Labs' upstream skills and points Antigravity to their official remote MCP endpoint (`https://api.prod.adaptionlabs.ai/api/v1/mcp`).
 
-## What's Included
+## What's Ported
 
-- **Remote MCP Server (`adaption-labs`)** — connects to `https://api.prod.adaptionlabs.ai/api/v1/mcp` over Streamable HTTP (18 tools).
-- **3 Agent Skills**:
+- **MCP Configuration (`mcp_config.json`)** — connects Antigravity to Adaption Labs' official remote MCP endpoint (`https://api.prod.adaptionlabs.ai/api/v1/mcp`) with a native `ADAPTION_API_KEY` prompt.
+- **3 Upstream Agent Skills** (copied from `adaption-claude-plugin`):
   | Skill | Description |
   |-------|-------------|
   | `adaption-dataset` | Import, adapt, augment, translate, localize, and combine datasets |
@@ -137,4 +137,4 @@ adaption-antigravity-plugin/
 
 ---
 
-Made by [egraich](https://egraich.dev) <3
+Ported by [egraich](https://egraich.dev) <3
